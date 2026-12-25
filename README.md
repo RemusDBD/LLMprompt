@@ -18,6 +18,8 @@ Generate question based on your provided content. Good for self-learner with any
 
 - [Find Video from Quote & Thumbnail](Search/FindVideofromQuote&Thumbnail.md)
 Find back a video from cache thumbnail based on the quote you remember from who he is. Work best at usual google search.
+- [YT Channel Public Videos URL DUMP](Search/PublicYTVideoURLDUMP.md)
+A reusable, self-contained zero-prompt. Paste this into any fresh conversation along with the channel URL and Content ID. Work at KiMi.
 ---
 ## Neural Network Visualization
 
